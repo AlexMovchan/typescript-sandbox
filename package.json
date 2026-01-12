@@ -11,7 +11,7 @@
     "@types/webpack-manifest-plugin": "^2.1.0",
     "react": "^16.12.0",
     "react-dom": "^16.12.0",
-    "react-scripts": "3.3.0"
+    "react-scripts": "5.0.1"
   },
   "scripts": {
     "start": "react-scripts start",
@@ -54,7 +54,7 @@
     "typescript": "^3.7.3",
     "webpack": "^4.41.2",
     "webpack-cli": "^3.3.10",
-    "webpack-dev-server": "^3.9.0",
+    "webpack-dev-server": "^5.2.2",
     "webpack-fail-plugin": "^2.0.0",
     "webpack-manifest-plugin": "^2.2.0"
   }
